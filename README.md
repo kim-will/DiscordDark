@@ -1,2 +1,2 @@
 # DiscordDark
-Discord Dark theme for Fluxer
+A Discord Dark inspired theme for Fluxer, changing only the colour palette and layout.
